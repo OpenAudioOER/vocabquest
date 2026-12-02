@@ -5,20 +5,20 @@ export interface WordItem {
 }
 
 export const INITIAL_WORD_LIST: WordItem[] = [
-  { id: "face", word: "face", sentence: "She washed her face with warm water before bed." },
-  { id: "lake", word: "lake", sentence: "We saw little ducks swimming across the calm lake." },
-  { id: "ride", word: "ride", sentence: "Can we go for a wagon ride around the park?" },
-  { id: "time", word: "time", sentence: "It is time to put away your crayons and wash your hands." },
-  { id: "bike", word: "bike", sentence: "He wore his helmet while riding his new bike down the sidewalk." },
-  { id: "date", word: "date", sentence: "Write today's date at the very top of your paper." },
-  { id: "grade", word: "grade", sentence: "My sister is excited to be in the second grade this year." },
-  { id: "why", word: "why", sentence: "Why did the puppy bark at the funny squirrel?" },
-  { id: "sunny", word: "sunny", sentence: "It was a bright, sunny afternoon to play outside." },
-  { id: "july", word: "july", sentence: "We watch colorful fireworks in the sky during the month of July." },
-  { id: "fine", word: "fine", sentence: "I scraped my knee, but I am doing fine now." },
-  { id: "party", word: "party", sentence: "Everyone ate cake and played games at the birthday party." },
-  { id: "place", word: "place", sentence: "The library is a quiet place to read good books." },
-  { id: "page", word: "page", sentence: "Please turn to the next page of your reading book." },
-  { id: "try", word: "try", sentence: "Always try your best, even when the puzzle is hard." },
-  { id: "kind", word: "kind", sentence: "It is nice to be kind and share your toys with friends." }
+  { id: "straw", word: "straw", sentence: "She drank her cold lemonade through a colorful straw." },
+  { id: "draw", word: "draw", sentence: "He used his favorite blue crayon to draw a big dinosaur." },
+  { id: "hawk", word: "hawk", sentence: "We looked up and saw a brown hawk soaring high in the sky." },
+  { id: "caught", word: "caught", sentence: "Mia jumped up and caught the baseball with her glove." },
+  { id: "pause", word: "pause", sentence: "Please press pause on the movie while I get some popcorn." },
+  { id: "mall", word: "mall", sentence: "Our family went to the shopping mall to buy new sneakers." },
+  { id: "fall", word: "fall", sentence: "In the fall, the leaves turn bright orange and red." },
+  { id: "wall", word: "wall", sentence: "We hung her painting right on the bedroom wall." },
+  { id: "talk", word: "talk", sentence: "Good friends like to sit together and talk during lunch." },
+  { id: "walk", word: "walk", sentence: "After dinner, we take our puppy for a walk around the block." },
+  { id: "chalkboard", word: "chalkboard", sentence: "The teacher wrote today's math problem on the green chalkboard." },
+  { id: "august", word: "August", sentence: "Summer vacation ends in August right before school starts." },
+  { id: "almost", word: "almost", sentence: "Keep going, you are almost finished with the puzzle." },
+  { id: "small", word: "small", sentence: "A tiny ladybug is a very small red beetle." },
+  { id: "because", word: "because", sentence: "He brought his umbrella because it looked like rain." },
+  { id: "also", word: "also", sentence: "I like strawberries, and I also like sweet blueberries." }
 ];
