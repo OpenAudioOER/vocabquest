@@ -5,6 +5,7 @@ import { VocabQuest } from './views/VocabQuest';
 import { GovQuiz } from './views/GovQuiz';
 import { StatesExplorer } from './views/StatesExplorer';
 import { SpellingSparkle } from './views/SpellingSparkle';
+import { VocabLab } from './views/VocabLab';
 import { Navbar } from './components/layout/Navbar';
 
 const App: React.FC = () => {
@@ -19,6 +20,7 @@ const App: React.FC = () => {
             <Route path="/govquiz" element={<GovQuiz />} />
             <Route path="/states" element={<StatesExplorer />} />
             <Route path="/spelling" element={<SpellingSparkle />} />
+            <Route path="/vocab" element={<VocabLab />} />
           </Routes>
         </main>
       </div>

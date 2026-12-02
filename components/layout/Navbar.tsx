@@ -13,6 +13,8 @@ export const Navbar: React.FC = () => {
                 return "Ms. Arbuckle's 4th Grade Class";
             case '/states':
                 return "Ms. Lin & Lim's 5th Grade Class";
+            case '/vocab':
+                return "5th Grade Vocabulary Prep";
             case '/spelling':
                 return "Ms. Diep's 2nd Grade Class";
             case '/govquiz':

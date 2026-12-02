@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { BookOpen, ArrowRight, Landmark, MapPin, Wand2 } from 'lucide-react';
+import { BookOpen, ArrowRight, Landmark, MapPin, Wand2, Sparkles } from 'lucide-react';
 
 export const Home: React.FC = () => {
     return (
@@ -18,6 +18,37 @@ export const Home: React.FC = () => {
 
                 {/* Bento Grid */}
                 <div className="bento-grid">
+                    {/* Featured Card 0: Word Lab (5th Grade Vocabulary) */}
+                    <Link
+                        to="/vocab"
+                        className="group relative bg-indigo-50/80 rounded-3xl border-2 border-indigo-200/70 p-8 shadow-glow-blue bento-card-playful bento-card-wide cursor-pointer overflow-hidden"
+                    >
+                        <div className="relative z-10 h-full flex flex-col justify-between">
+                            <div>
+                                <div className="w-16 h-16 rounded-2xl bg-indigo-600 text-white flex items-center justify-center mb-8 shadow-lg">
+                                    <Sparkles size={32} aria-hidden="true" />
+                                </div>
+                                <h3 className="text-3xl sm:text-4xl font-extrabold text-indigo-950 mb-4">Word Lab</h3>
+                                <p className="text-slate-700 font-medium text-lg leading-relaxed max-w-xl">
+                                    5th-grade vocabulary mastery! Learn Greek roots, crack unseen fill-in-the-blank context clues, and conquer the full Word-Bank practice exam.
+                                </p>
+                            </div>
+
+                            <div className="flex items-center justify-between mt-8">
+                                <span className="px-4 py-1.5 rounded-full text-sm font-bold bg-indigo-600 text-white shadow-sm">
+                                    New • 5th Grade Vocab
+                                </span>
+                                <div className="w-12 h-12 rounded-full bg-white text-indigo-600 flex items-center justify-center shadow-md group-hover:scale-110 transition-transform">
+                                    <ArrowRight size={24} aria-hidden="true" />
+                                </div>
+                            </div>
+                        </div>
+
+                        <div className="absolute top-0 right-0 p-12 opacity-5 pointer-events-none group-hover:opacity-10 transition-opacity">
+                            <Sparkles size={180} className="text-indigo-600" aria-hidden="true" />
+                        </div>
+                    </Link>
+
                     {/* Featured Card 1: US States Explorer */}
                     <Link
                         to="/states"
