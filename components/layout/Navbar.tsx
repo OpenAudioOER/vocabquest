@@ -5,6 +5,10 @@ export const Navbar: React.FC = () => {
     const location = useLocation();
     const isHome = location.pathname === '/';
 
+    if (location.pathname.toLowerCase().startsWith('/jeopardy')) {
+        return null;
+    }
+
     const isDarkTheme = location.pathname === '/vocabquest';
 
     const getSubtitle = () => {

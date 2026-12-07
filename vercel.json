@@ -1,4 +1,16 @@
 {
+  "redirects": [
+    {
+      "source": "/jeopardy",
+      "destination": "https://jeopardy-final-review.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/jeopardy/",
+      "destination": "https://jeopardy-final-review.vercel.app/",
+      "permanent": false
+    }
+  ],
   "rewrites": [
     {
       "source": "/(.*)",
