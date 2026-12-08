@@ -7,22 +7,22 @@ Save your recorded `.mp3` files in this folder:
 
 ## 📁 Current 16 Word Filenames:
 
-- `straw.mp3`
-- `draw.mp3`
-- `hawk.mp3`
-- `caught.mp3`
-- `pause.mp3`
-- `mall.mp3`
-- `fall.mp3`
-- `wall.mp3`
-- `talk.mp3`
-- `walk.mp3`
-- `chalkboard.mp3`
-- `august.mp3`
-- `almost.mp3`
-- `small.mp3`
-- `because.mp3`
-- `also.mp3`
+- `soil.mp3`
+- `noise.mp3`
+- `choice.mp3`
+- `enjoy.mp3`
+- `toy.mp3`
+- `house.mp3`
+- `shout.mp3`
+- `ground.mp3`
+- `down.mp3`
+- `owl.mp3`
+- `allow.mp3`
+- `mouth.mp3`
+- `point.mp3`
+- `young.mp3`
+- `found.mp3`
+- `sound.mp3`
 
 ---
 
